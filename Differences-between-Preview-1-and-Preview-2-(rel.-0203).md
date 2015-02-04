@@ -1,4 +1,5 @@
 Maybe some people are interested which changes have been made from preview-1 to preview-2  (rel. 0203)
+
 I did a manual comparison, which took some time. You can concentrate now better on studying than compare the versions ... ;-)
 
 
@@ -15,7 +16,7 @@ I did a manual comparison, which took some time. You can concentrate now better 
   - Font Sizes and Attributes (some new paragraphs)
   - Formatted text : enhanced examples (from 3 to 7 pages)
 
-- chapter 4: enhanced sections (from section 2 of preview 1)
+- chapter 4: enhanced sections (from chapter 2 of preview 1)
   - Stacks of views : longer, enhanced examples
   - Scrolling content : screenshots added at the end
   - Frame and BoxView : more examples and screenshots
