@@ -1,4 +1,4 @@
-May some people are interested which changes have been made from preview 1 to 2  (rel. 0203)
+Maybe some people are interested which changes have been made from preview-1 to preview-2  (rel. 0203)
 I did a manual comparison, which took some time. You can concentrate now better on studying than compare the versions ... ;-)
 
 
