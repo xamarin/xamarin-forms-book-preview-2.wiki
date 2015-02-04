@@ -27,7 +27,8 @@ I did a manual comparison, which took some time. You can concentrate now better 
   - Empirically Fitting Text (new, about GetSizeRequest, SizeRequest ..)
 
 
-## Removed from preview 2 (til now)
+## Removed / not included in preview 2 (til now)
+If some of it doesn't make it into the final version, keep preview-1 so the gems don't get lost.
 - chapter 4: 
   - v7: page navigation
   - v8: notes in list view, enum files
