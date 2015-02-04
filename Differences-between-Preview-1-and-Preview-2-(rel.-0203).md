@@ -4,7 +4,23 @@ I did a manual comparison, which took some time. You can concentrate now better 
 
 
 ## New or enhanced in preview 2
-- chapter 7 and 8: XAML in Xamarin Forms
+**The long awaited topic XAML first**
+- chapter 7 XAML vs. Code
+ - Basic XAML Syntax
+   - Properties and Attributes
+   - Property-Element Syntax
+   - Adding a XAML Page to Your Project
+   - Platform Specificity in the XAML File
+    -The Content Property Attribute
+   - Formatted Text
+- chapter 8: Code and XAML in Harmony
+ - Passing Arguments
+  - Constructors with Arguments
+  - Can I Call Methods from XAML?
+ - The x:Name Attribute
+ - Custom XAML-Based Views
+ - Events and Handlers
+ - Tap Gestures
 
 - chapter 2: new or enhanced sections 
   - Inside the Files (new)
